@@ -1,0 +1,1 @@
+# kasir_sell_only
